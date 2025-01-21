@@ -15,6 +15,7 @@
 - 항상 실행되기 때문에 디폴트 실행 명령어로 주로 사용됨
 
 
+## CMD Overrided
 
 도대체 CMD가 Overrided 되는 상황이 뭐가 있을까 했는데
 docker-compose.yaml로 docker image를 사용하는 경우 command를 사용하여 override할 수 있었다,
