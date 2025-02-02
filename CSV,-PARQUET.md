@@ -1,4 +1,4 @@
-# CSV
+![](https://miro.medium.com/v2/resize:fit:1202/format:webp/0*dVVxoDLCN7bTLefL.gif)# CSV
 
 - Comma Separated Values
 - Comma로 value를 구분하고, 줄바꿈 문자로 레코드 구분
@@ -23,7 +23,7 @@
 
 - Hadoop 생태계에서 사용하는 데이터 파일 포맷
 
-![image.png](attachment:e0124916-8b0a-474d-b5a4-c2ddd7c4e17c:image.png)
+![image.png](https://miro.medium.com/v2/resize:fit:1202/format:webp/0*dVVxoDLCN7bTLefL.gif)
 
 - Header, Blocks, Footer…
 - Column 기반
