@@ -1,4 +1,4 @@
-![](https://miro.medium.com/v2/resize:fit:1202/format:webp/0*dVVxoDLCN7bTLefL.gif)# CSV
+# CSV
 
 - Comma Separated Values
 - Comma로 value를 구분하고, 줄바꿈 문자로 레코드 구분
@@ -23,12 +23,13 @@
 
 - Hadoop 생태계에서 사용하는 데이터 파일 포맷
 
-![image.png](https://miro.medium.com/v2/resize:fit:1202/format:webp/0*dVVxoDLCN7bTLefL.gif)
+![](https://miro.medium.com/v2/resize:fit:1202/format:webp/0*dVVxoDLCN7bTLefL.gif)
 
 - Header, Blocks, Footer…
 - Column 기반
 
-![image.png](attachment:106730fb-af91-450b-a0a0-e0b96183aef0:image.png)
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FORnKW%2FbtrX4YQtWno%2FkZGVfvhG3j8wkYudYHF3P1%2Fimg.png)
+
 
 ## 장점
 
