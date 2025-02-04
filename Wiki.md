@@ -23,3 +23,11 @@
 [Spark Ports](https://github.com/SpeOwO/Wiki-HMG/wiki/Spark-Ports)
 
 [CSV, PARQUET](https://github.com/SpeOwO/Wiki-HMG/wiki/CSV,-PARQUET)
+
+[5주차]
+
+[AWS Global Infra](https://github.com/SpeOwO/Wiki-HMG/wiki/AWS-Global-Infra)
+
+[AWS VPC](https://github.com/SpeOwO/Wiki-HMG/wiki/AWS-VPC)
+
+[AWS IAM](https://github.com/SpeOwO/Wiki-HMG/wiki/AWS-IAM)
