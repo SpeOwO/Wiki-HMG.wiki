@@ -1,67 +1,27 @@
 ## 펨코 자동차 게시판 아이오닉9 관련 게시글 모음
 
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=프레&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=%ED%94%84%EB%A0%88&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=%ED%94%84%EB%A0%88&search_target=title_content&page=1)
-- https://www.fmkorea.com/7996991247
-    - 아이오닉9 그린 펄 색 평가 → 별로임
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7996658471&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7996658471&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7996658471&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 항속형 평가 → 왜 성능형이랑 차이가 안 나요?
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7995889446&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7995889446&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7995889446&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 구독옵션 → 별로
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7995383039&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7995383039&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7995383039&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 브레이크등 예쁘다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7995364026&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7995364026&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7995364026&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 전면은 예쁜데 후면은 별로
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7995290283&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7995290283&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7995290283&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 가격 저렴하다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7994148534&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7994148534&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7994148534&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉6 뒷자리 넓다, 충전 빠르다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 ICCU 이슈 무섭다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 후면 에쁘다
-    - 스타리아 같기도 해서 별로다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7993447143&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7993447143&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7993447143&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9 2열 레그레스트 좋다
-    - 팰리세이드 하이브리드에도 없는 옵션인데
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991675908&search_keyword=아이오닉&search_target=title_content&page=1](https://www.fmkorea.com/search.php?mid=car&document_srl=7991675908&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991675908&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
-    - 아이오닉9이 팰리세이드 수요 많이 먹을 듯
-    - 옵션 선택 범위도 좋다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991663055&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7991663055&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991663055&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아이오닉 가로 디스플레이 대신 태블릿 사이즈 디스플레이 넣어달라
-        - 태블릿 사이즈 디스플레이 넣으려면 물리버튼 다 치워야 돼서 불편해
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991649057&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7991649057&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991649057&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아이오닉9 빨리 사야지
-        - EV9이랑 고민된다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991504201&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7991504201&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991504201&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아이오닉9은 모든 트림 좋네
-        - 팰리는 별로
-        - 아이오닉9 내장재 별로야
-        - 아이오닉9 프레 노옵하면 가성비
-        - 슬라이딩도어 넣어주지..
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990957780&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990957780&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990957780&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아이오닉9 성능형 제로백 4.9초 빠르다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990897183&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990897183&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990897183&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 가격 좋다, 팰리 살까 이거 살까 고민되네
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990789839&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990789839&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990789839&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 EV9보다 가격 좋고 더 크고, 성능도 좋다
-        - 대신 못 생겼다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990529503&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990529503&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990529503&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 가격은 좋은데 후미등 정말 별로
-        - 댓글 많이 달림, 가격은 좋다, 후미등 진짜 별로다, 스타리아 같다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990375354&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990375354&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990375354&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 성능형 항속형 차이가 잘 안 난다. 4륜 성능형 ㄱㄱ
-        - 현기제네 4륜 별로다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990153059&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990153059&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990153059&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 가성비 좋다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7990107614&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7990107614&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7990107614&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 EV9보다 크다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7989982019&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7989982019&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7989982019&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 가격, 트림 옵션 다 좋은데 os 바뀌면 별로일 듯
-        - 괜찮은 편이다. 걱정 안 해도 됨
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 프레에 빌트인캠 좋다
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7989966262&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7989966262&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7989966262&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9가 팰리 압살
-- [[https://www.fmkorea.com/search.php?mid=car&document_srl=7989957041&search_keyword=아이오닉&search_target=title_content&page=2](https://www.fmkorea.com/search.php?mid=car&document_srl=7989957041&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)](https://www.fmkorea.com/search.php?mid=car&document_srl=7989957041&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
-    - 아9 가성비 굳
-        - 4휠 항속 캘리 ㄱㄱ
+- [아이오닉9 그린 펄 색 평가 → 별로임](https://www.fmkorea.com/7996991247)
+- [아이오닉9 항속형 평가 → 왜 성능형이랑 차이가 안 나요?](https://www.fmkorea.com/search.php?mid=car&document_srl=7996658471&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 구독옵션 → 별로](https://www.fmkorea.com/search.php?mid=car&document_srl=7995889446&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 브레이크등 예쁘다](https://www.fmkorea.com/search.php?mid=car&document_srl=7995383039&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 전면은 예쁜데 후면은 별로](https://www.fmkorea.com/search.php?mid=car&document_srl=7995364026&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 가격 저렴하다](https://www.fmkorea.com/search.php?mid=car&document_srl=7995290283&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉6 뒷자리 넓다, 충전 빠르다](https://www.fmkorea.com/search.php?mid=car&document_srl=7994148534&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 ICCU 이슈 무섭다](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 후면 예쁘다](https://www.fmkorea.com/search.php?mid=car&document_srl=7993632665&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 2열 레그레스트 좋다](https://www.fmkorea.com/search.php?mid=car&document_srl=7993447143&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9이 팰리세이드 수요 많이 먹을 듯](https://www.fmkorea.com/search.php?mid=car&document_srl=7991675908&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=1)
+- [아이오닉9 가로 디스플레이 대신 태블릿 사이즈 디스플레이 넣어달라](https://www.fmkorea.com/search.php?mid=car&document_srl=7991663055&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 빨리 사야지](https://www.fmkorea.com/search.php?mid=car&document_srl=7991649057&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9은 모든 트림 좋네](https://www.fmkorea.com/search.php?mid=car&document_srl=7991504201&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 성능형 제로백 4.9초 빠르다](https://www.fmkorea.com/search.php?mid=car&document_srl=7990957780&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 가격 좋다, 팰리 살까 이거 살까 고민되네](https://www.fmkorea.com/search.php?mid=car&document_srl=7990897183&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 EV9보다 가격 좋고 더 크고, 성능도 좋다](https://www.fmkorea.com/search.php?mid=car&document_srl=7990789839&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 가격은 좋은데 후미등 정말 별로](https://www.fmkorea.com/search.php?mid=car&document_srl=7990529503&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 성능형 항속형 차이가 잘 안 난다. 4륜 성능형 ㄱㄱ](https://www.fmkorea.com/search.php?mid=car&document_srl=7990375354&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 가성비 좋다](https://www.fmkorea.com/search.php?mid=car&document_srl=7990153059&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 EV9보다 크다](https://www.fmkorea.com/search.php?mid=car&document_srl=7990107614&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 가격, 트림 옵션 다 좋은데 os 바뀌면 별로일 듯](https://www.fmkorea.com/search.php?mid=car&document_srl=7989982019&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 프레에 빌트인캠 좋다](https://www.fmkorea.com/search.php?mid=car&document_srl=7991580040&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9가 팰리 압살](https://www.fmkorea.com/search.php?mid=car&document_srl=7989966262&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
+- [아이오닉9 가성비 굳](https://www.fmkorea.com/search.php?mid=car&document_srl=7989957041&search_keyword=%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89&search_target=title_content&page=2)
